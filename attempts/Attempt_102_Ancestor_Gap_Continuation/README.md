@@ -16,6 +16,6 @@ For D=2 and ell=3, the frontier has degree 4=2D while this canonical schedule re
 - Frontier counts and degrees checked through path length 8.
 
 The exact theorem, proof, scripts, tests and finite outputs are in this directory. The downloadable ZIP accompanying this conversation has SHA-256:
-`0b45d80ca1636f97e6109809b0a74c8b16ea1f4f7b29ddc395498596f65b1ed4`.
+`685f7e75f46b40e828b6b65c1d771822bb642f13f9ae0f904479c50b81f20f1d`.
 
 No global qPC lower bound, global 2D counterexample, Braun separated-space theorem, Lean proof, P=NP or P!=NP claim is made.
