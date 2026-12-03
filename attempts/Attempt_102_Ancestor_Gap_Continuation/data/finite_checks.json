@@ -12,7 +12,7 @@
   },
   "coefficientwise_raw_polynomial_telescoping_checks": 90,
   "unit_tests": {
-    "passed": 5,
+    "passed": 6,
     "failed": 0
   },
   "frontier_profiles": [
