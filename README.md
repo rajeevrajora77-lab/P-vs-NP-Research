@@ -4,11 +4,11 @@ This repository indexes and stores reproducible research packages from the P vs 
 
 ## Current publication status
 
-The initial archive inventory found 51 original ZIP packages available in the publishing session: Attempts 102–105 and 149–195. Every archive passed a ZIP structural-integrity check before publication preparation.
+The publishing session found 51 original ZIP packages: Attempts 102–105 and 149–195. Every archive passed a ZIP structural-integrity check. The repository currently contains the archive inventory and research documentation; the ZIP binaries are packaged in the companion bundle and are awaiting the final binary-upload step.
 
-**Important:** The 51 ZIP binaries themselves could not be transferred through the currently available GitHub connector actions in this session (the connector exposes text/blob operations but no local-file upload or Git push action). Their exact filenames, byte sizes, SHA-256 digests, and integrity status are recorded in `ARCHIVE_INDEX.json`. The original ZIPs remain available as downloadable files in the originating ChatGPT conversation.
+Their exact filenames, byte sizes, SHA-256 digests, and integrity status are recorded in `ARCHIVE_INDEX.json`. The complete set of available original ZIPs is included in the companion bundle `P_vs_NP_Research_Complete_Archive_Bundle.zip` prepared with this repository update.
 
-Attempts 001–101 (except the available archive labelled 102) and 106–148 were not present in the publishing session. They are not reconstructed or fabricated.
+Attempts 001–101 and 106–148 were not present in the publishing session. They are not reconstructed or fabricated. Note that the available archive set starts at Attempt 102.
 
 ## Scientific cautions
 
@@ -20,7 +20,7 @@ See `RESEARCH_STATUS.md` and `ARCHIVE_INDEX.json`.
 
 ## Uploading the full binary archive set
 
-The prepared bundle contains the original ZIPs under `archives/`. To publish them from your own machine, extract `P_vs_NP_Research_Complete_Archive_Bundle.zip`, place `upload_to_github.py` beside the extracted `archives/` folder and metadata files, set `GITHUB_TOKEN` to a GitHub token with repository Contents write access, and run:
+The companion ZIP bundle contains the original ZIPs under `archives/`, this README, the archive index, research status, checksum manifest, and `upload_to_github.py`. Extract the bundle, set `GITHUB_TOKEN` to a GitHub token with repository Contents write access, then run:
 
 ```bash
 python upload_to_github.py /path/to/extracted_bundle
