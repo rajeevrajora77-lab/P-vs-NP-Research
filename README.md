@@ -17,3 +17,13 @@ These archives contain exploratory mathematical work, local polynomial-calculus 
 The inherited bipartite LPS mod-3 Tseitin lower-bound input remains conditional. The latest recorded best claimed unrestricted quotient-PC transfer bound remains `<= 2D+1`; a global `2D` simulation has not been established. Ordinary total-degree Polynomial Calculus and multilinear quotient-PC must remain distinct. Nothing here establishes `P = NP` or `P != NP`.
 
 See `RESEARCH_STATUS.md` and `ARCHIVE_INDEX.json`.
+
+## Uploading the full binary archive set
+
+The prepared bundle contains the original ZIPs under `archives/`. To publish them from your own machine, extract `P_vs_NP_Research_Complete_Archive_Bundle.zip`, place `upload_to_github.py` beside the extracted `archives/` folder and metadata files, set `GITHUB_TOKEN` to a GitHub token with repository Contents write access, and run:
+
+```bash
+python upload_to_github.py /path/to/extracted_bundle
+```
+
+The script validates ZIP integrity and archive/index path consistency, then writes all files in one Git tree and commit to `main`. It never embeds or prints the token.
