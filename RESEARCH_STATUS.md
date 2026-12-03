@@ -29,3 +29,7 @@ Refer to each ZIP for its own exact theorem, assumptions, verification code, and
 6. Keep Braun-style separated-space claims conditional on every construction, density, and intersection hypothesis being verified.
 
 The inherited AR/LPS lower-bound input remains conditional. Attempts 039, 043, and 045 remain unavailable. No Lean verification is claimed unless a pinned Lean 4.34.0-rc2 environment and passing checks are supplied. Nothing in this repository establishes `P = NP` or `P != NP`.
+
+## Attempt 102 ancestor-gap continuation (2026-12-03)
+
+A separate non-overwriting continuation package is stored under `attempts/Attempt_102_Ancestor_Gap_Continuation/`. It proves a path-frontier identity for an explicitly stated F3 one-hot accumulator gate system, with frontier size 3^(ell-1), frontier degree ell+1, and a legal single-variable ordinary-PC schedule of degree at most ell+2. For D=2, the canonical schedule reaches 2D+1 at ell=3. This is a limitation of the displayed normalization route, not a qPC lower bound or global counterexample. See the directory's report, source, independent verifiers, tests, finite data and checksum for the companion ZIP.
